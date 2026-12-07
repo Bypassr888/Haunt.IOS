@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haunt.IOS | A Bypassr888 app</title>
+  <meta name="description" content="Haunt.IOS is a fast, lightweight Apple location changer from Bypassr888. Works with any app that uses your location.">
+  <meta name="theme-color" content="#0d0620">
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="haunt.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="../index.html" data-main="index.html" class="brand"><img src="logo.svg" alt="Bypassr888 logo"><span>Bypassr<b>888</b></span></a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#requirements">Requirements</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="../apps.html" data-main="apps.html">All apps</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="app-icon">👻</div>
+        <span class="eyebrow">A Bypassr888 app &middot; <span id="statusText">Coming soon</span></span>
+        <h1>Haunt<span class="grad">.IOS</span></h1>
+        <p>A fast, lightweight Apple location changer. It works with any app that uses your location, like Snapchat.</p>
+        <div class="hero-cta">
+          <a id="downloadBtn" class="btn btn-primary disabled" href="#" aria-disabled="true">Coming soon</a>
+          <a href="#requirements" class="btn btn-ghost">What you need</a>
+        </div>
+        <div class="platform-row">
+          <span class="tag">Windows</span><span class="tag">Apple</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>Small, fast, simple</h2>
+          <p>Everything you need to change your iPhone’s location, and nothing you don’t.</p>
+        </div>
+        <div class="grid">
+          <div class="card"><div class="icon">⚡</div><h3>Fast &amp; lightweight</h3><p>Opens quickly and stays out of the way. No bloat, no clutter.</p></div>
+          <div class="card"><div class="icon">📍</div><h3>Works with location apps</h3><p>Any app that reads your location can see your new one, for example Snapchat.</p></div>
+          <div class="card"><div class="icon">🖥️</div><h3>Runs from your PC</h3><p>Control everything from your Windows computer over a USB cable.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Requirements -->
+    <section id="requirements">
+      <div class="container">
+        <div class="section-head">
+          <h2>What you need</h2>
+          <p>Haunt.IOS needs a few things before it can work.</p>
+        </div>
+        <div class="warning">
+          <b>⚠️ Required:</b> a computer, a cable, and <b>Apple Developer Mode turned on</b>.
+        </div>
+        <div class="steps">
+          <div class="step"><span class="num">1</span><h3>A computer</h3><p>A Windows PC runs Haunt.IOS and sends the location to your iPhone.</p></div>
+          <div class="step"><span class="num">2</span><h3>A cable</h3><p>Connect your iPhone to the computer with a USB cable.</p></div>
+          <div class="step"><span class="num">3</span><h3>Developer Mode on</h3><p>Turn on Developer Mode on your iPhone in Settings, then Privacy &amp; Security.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+      <div class="container">
+        <div class="section-head"><h2>Questions</h2></div>
+        <div class="faq">
+          <details><summary>When is it coming out?</summary><p>Haunt.IOS is coming soon. This page will show the download button as soon as it’s ready.</p></details>
+          <details><summary>Can I use it with just my phone?</summary><p>No. Haunt.IOS needs a computer and a cable connected to your iPhone.</p></details>
+          <details><summary>Do I need Developer Mode?</summary><p>Yes. Apple Developer Mode must be turned on for Haunt.IOS to work.</p></details>
+          <details><summary>Which apps does it work with?</summary><p>Any app that uses your device’s location, for example Snapchat.</p></details>
+          <details><summary>Is it safe to use?</summary><p>Please use Haunt.IOS responsibly and follow the rules and terms of any app you use it with.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="cta-box">
+          <h2>More from Bypassr888</h2>
+          <p>Haunt.IOS is one of the apps we make. See the rest.</p>
+          <a href="../apps.html" data-main="apps.html" class="btn btn-primary">See all apps</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="../index.html" data-main="index.html" class="brand"><img src="logo.svg" alt=""><span>Bypassr<b>888</b></span></a>
+      <div class="footer-links">
+        <a href="../index.html" data-main="index.html">Home</a><a href="../apps.html" data-main="apps.html">Apps</a><a href="../about.html" data-main="about.html">About</a>
+      </div>
+      <small>© <span id="year"></span> Bypassr888. Haunt.IOS is not affiliated with Apple or Snapchat.</small>
+    </div>
+  </footer>
+
+  <script>
+    // ==== SET THIS when Haunt.IOS is ready to download ====
+    const DOWNLOAD_URL = "";   // e.g. "https://yoursite.com/Haunt.IOS-setup.exe"
+
+    // ==== URL of the main Bypassr888 site. "../" works when both sites are in the same folder.
+    // If Haunt.IOS is hosted on its own, set this to e.g. "https://bypassr888.com/"
+    const MAIN_SITE = "../";
+    document.querySelectorAll("[data-main]").forEach(a => {
+      a.href = MAIN_SITE + a.dataset.main;
+    });
+
+    const btn = document.getElementById("downloadBtn");
+    if (DOWNLOAD_URL) {
+      btn.href = DOWNLOAD_URL;
+      btn.textContent = "Download for Windows";
+      btn.classList.remove("disabled");
+      btn.removeAttribute("aria-disabled");
+      document.getElementById("statusText").textContent = "Available now";
+    } else {
+      btn.addEventListener("click", e => e.preventDefault());
+    }
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
